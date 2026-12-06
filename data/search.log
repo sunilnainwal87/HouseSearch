@@ -66812,3 +66812,96 @@ requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='www.heylen.be', port=
 2026-12-05 14:57:45,847 INFO agent.deduplication: Saved 6008 seen listing IDs
 2026-12-05 14:57:45,863 INFO __main__: Reports saved: report_2026-12-05.json, report_2026-12-05.html
 2026-12-05 14:57:45,863 INFO __main__: === HouseSearch agent done: 170 new listings ===
+2026-12-06 14:54:53,344 INFO __main__: === HouseSearch agent starting ===
+2026-12-06 14:54:53,376 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for boortmeerbeek
+2026-12-06 14:54:55,398 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for hever
+2026-12-06 14:54:57,430 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for steenokkerzeel
+2026-12-06 14:54:59,452 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for haacht
+2026-12-06 14:55:01,480 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for zemst
+2026-12-06 14:55:03,506 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for kortenberg
+2026-12-06 14:55:05,540 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for mechelen
+2026-12-06 14:55:07,541 INFO agent.scraper_base: [zimmo] scraped 0 listings
+2026-12-06 14:55:07,604 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 3190
+2026-12-06 14:55:09,661 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 3191
+2026-12-06 14:55:11,718 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 1820
+2026-12-06 14:55:13,776 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 3150
+2026-12-06 14:55:15,836 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 1980
+2026-12-06 14:55:17,910 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 3070
+2026-12-06 14:55:19,959 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 2800
+2026-12-06 14:55:21,961 INFO agent.scraper_base: [logic-immo] scraped 0 listings
+2026-12-06 14:55:27,487 ERROR agent.scrapers.local_agencies: [heylen] error for boortmeerbeek: HTTPSConnectionPool(host='www.heylen.be', port=443): Max retries exceeded with url: /nl/te-koop?type=huis&regio=boortmeerbeek&maxprijs=560000 (Caused by SSLError(SSLError(1, '[SSL] record layer failure (_ssl.c:2592)')))
+urllib3.exceptions.SSLError: [SSL] record layer failure (_ssl.c:2592)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='www.heylen.be', port=443): Max retries exceeded with url: /nl/te-koop?type=huis&regio=boortmeerbeek&maxprijs=560000 (Caused by SSLError(SSLError(1, '[SSL] record layer failure (_ssl.c:2592)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/runner/work/HouseSearch/HouseSearch/agent/scrapers/local_agencies.py", line 29, in _scrape
+    resp = requests.get(url, headers=HEADERS, timeout=20)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/requests/adapters.py", line 727, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='www.heylen.be', port=443): Max retries exceeded with url: /nl/te-koop?type=huis&regio=boortmeerbeek&maxprijs=560000 (Caused by SSLError(SSLError(1, '[SSL] record layer failure (_ssl.c:2592)')))
+2026-12-06 14:55:40,050 INFO agent.scrapers.local_agencies: [heylen] 2060 total listings
+2026-12-06 14:55:40,051 INFO agent.scraper_base: [heylen] scraped 2060 listings
+2026-12-06 14:55:59,076 INFO agent.scrapers.local_agencies: [dewaele] 784 total listings
+2026-12-06 14:55:59,078 INFO agent.scraper_base: [dewaele] scraped 784 listings
+2026-12-06 14:55:59,078 INFO __main__: 2844 listings pass filters (out of 2844 raw)
+2026-12-06 14:55:59,080 INFO agent.deduplication: 28 new listings out of 2844 total
+2026-12-06 14:55:59,331 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:03,894 ERROR __main__: Telegram send failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-06 14:56:04,143 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:04,416 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:04,664 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:05,027 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:05,279 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:05,536 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:05,822 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:06,073 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:06,320 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:06,594 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:06,842 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:07,095 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:07,372 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:07,619 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:07,894 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:08,147 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:08,396 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:08,662 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:08,914 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:09,177 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:10,614 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:10,865 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:11,117 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:11,383 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:11,640 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:11,891 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:12,138 WARNING __main__: Telegram summary error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-06 14:56:12,143 INFO agent.deduplication: Saved 6012 seen listing IDs
+2026-12-06 14:56:12,149 INFO __main__: Reports saved: report_2026-12-06.json, report_2026-12-06.html
+2026-12-06 14:56:12,149 INFO __main__: === HouseSearch agent done: 28 new listings ===
