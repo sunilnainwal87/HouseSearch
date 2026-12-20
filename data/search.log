@@ -70017,3 +70017,37 @@ requests.exceptions.ConnectTimeout: HTTPSConnectionPool(host='www.dewaele.com', 
 2026-12-19 06:06:13,246 INFO agent.deduplication: Saved 6219 seen listing IDs
 2026-12-19 06:06:13,263 INFO __main__: Reports saved: report_2026-12-19.json, report_2026-12-19.html
 2026-12-19 06:06:13,263 INFO __main__: === HouseSearch agent done: 196 new listings ===
+2026-12-20 06:04:06,174 INFO __main__: === HouseSearch agent starting ===
+2026-12-20 06:04:06,315 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for boortmeerbeek
+2026-12-20 06:04:08,351 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for hever
+2026-12-20 06:04:10,390 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for steenokkerzeel
+2026-12-20 06:04:12,424 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for haacht
+2026-12-20 06:04:14,460 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for zemst
+2026-12-20 06:04:16,493 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for kortenberg
+2026-12-20 06:04:18,529 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for mechelen
+2026-12-20 06:04:20,530 INFO agent.scraper_base: [zimmo] scraped 0 listings
+2026-12-20 06:04:20,888 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 3190
+2026-12-20 06:04:22,973 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 3191
+2026-12-20 06:04:25,060 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 1820
+2026-12-20 06:04:27,137 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 3150
+2026-12-20 06:04:29,220 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 1980
+2026-12-20 06:04:31,297 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 3070
+2026-12-20 06:04:33,376 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 2800
+2026-12-20 06:04:35,378 INFO agent.scraper_base: [logic-immo] scraped 0 listings
+2026-12-20 06:04:50,392 INFO agent.scrapers.local_agencies: [heylen] 2424 total listings
+2026-12-20 06:04:50,394 INFO agent.scraper_base: [heylen] scraped 2424 listings
+2026-12-20 06:05:10,159 INFO agent.scrapers.local_agencies: [dewaele] 763 total listings
+2026-12-20 06:05:10,160 INFO agent.scraper_base: [dewaele] scraped 763 listings
+2026-12-20 06:05:10,161 INFO __main__: 2467 listings pass filters (out of 3187 raw)
+2026-12-20 06:05:10,163 INFO agent.deduplication: 7 new listings out of 2467 total
+2026-12-20 06:05:10,491 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-20 06:05:10,770 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-20 06:05:11,050 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-20 06:05:11,332 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-20 06:05:11,608 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-20 06:05:11,904 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-20 06:05:12,188 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-20 06:05:12,470 WARNING __main__: Telegram summary error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-20 06:05:12,476 INFO agent.deduplication: Saved 6220 seen listing IDs
+2026-12-20 06:05:12,481 INFO __main__: Reports saved: report_2026-12-20.json, report_2026-12-20.html
+2026-12-20 06:05:12,481 INFO __main__: === HouseSearch agent done: 7 new listings ===
