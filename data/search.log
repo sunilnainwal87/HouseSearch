@@ -71376,3 +71376,106 @@ requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='www.dewaele.com', por
 2026-12-28 06:07:30,481 INFO agent.deduplication: Saved 6243 seen listing IDs
 2026-12-28 06:07:30,485 INFO __main__: Reports saved: report_2026-12-28.json, report_2026-12-28.html
 2026-12-28 06:07:30,485 INFO __main__: === HouseSearch agent done: 0 new listings ===
+2026-12-29 06:04:36,921 INFO __main__: === HouseSearch agent starting ===
+2026-12-29 06:04:36,967 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for boortmeerbeek
+2026-12-29 06:04:38,996 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for hever
+2026-12-29 06:04:41,032 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for steenokkerzeel
+2026-12-29 06:04:43,068 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for haacht
+2026-12-29 06:04:45,111 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for zemst
+2026-12-29 06:04:47,154 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for kortenberg
+2026-12-29 06:04:49,197 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for mechelen
+2026-12-29 06:04:51,198 INFO agent.scraper_base: [zimmo] scraped 0 listings
+2026-12-29 06:04:51,474 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 3190
+2026-12-29 06:04:53,564 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 3191
+2026-12-29 06:04:55,675 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 1820
+2026-12-29 06:04:57,824 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 3150
+2026-12-29 06:04:59,941 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 1980
+2026-12-29 06:05:02,028 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 3070
+2026-12-29 06:05:04,144 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 2800
+2026-12-29 06:05:06,146 INFO agent.scraper_base: [logic-immo] scraped 0 listings
+2026-12-29 06:05:24,400 INFO agent.scrapers.local_agencies: [heylen] 2424 total listings
+2026-12-29 06:05:24,402 INFO agent.scraper_base: [heylen] scraped 2424 listings
+2026-12-29 06:05:46,470 INFO agent.scrapers.local_agencies: [dewaele] 679 total listings
+2026-12-29 06:05:46,471 INFO agent.scraper_base: [dewaele] scraped 679 listings
+2026-12-29 06:05:46,473 INFO __main__: 2413 listings pass filters (out of 3103 raw)
+2026-12-29 06:05:46,475 INFO agent.deduplication: 76 new listings out of 2413 total
+2026-12-29 06:05:46,941 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:47,410 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:47,876 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:48,322 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:48,759 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:49,214 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:49,649 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:50,095 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:50,566 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:51,039 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:51,478 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:51,918 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:52,385 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:52,823 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:53,262 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:53,711 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:54,166 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:54,627 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:55,074 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:55,517 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:55,964 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:56,431 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:56,867 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:57,308 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:57,831 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:58,284 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:58,729 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:59,169 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:05:59,635 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:00,068 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:00,525 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:00,970 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:01,466 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:01,927 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:02,378 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:02,827 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:03,266 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:04,830 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:05,277 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:05,745 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:06,212 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:06,658 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:07,135 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:07,569 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:08,044 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:08,489 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:08,937 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:09,391 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:09,838 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:10,279 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:10,743 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:11,179 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:11,622 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:12,086 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:12,517 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:12,964 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:13,415 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:13,860 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:14,325 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:14,758 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:15,204 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:15,675 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:16,107 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:16,552 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:16,997 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:17,452 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:17,892 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:18,363 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:18,827 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:19,274 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:19,730 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:20,182 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:20,653 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:21,098 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:21,528 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:21,959 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:22,393 WARNING __main__: Telegram summary error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-29 06:06:22,398 INFO agent.deduplication: Saved 6254 seen listing IDs
+2026-12-29 06:06:22,408 INFO __main__: Reports saved: report_2026-12-29.json, report_2026-12-29.html
+2026-12-29 06:06:22,408 INFO __main__: === HouseSearch agent done: 76 new listings ===
