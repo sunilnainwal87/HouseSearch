@@ -71589,3 +71589,58 @@ requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='www.dewaele.com', por
 2026-12-30 06:06:27,493 INFO agent.deduplication: Saved 6266 seen listing IDs
 2026-12-30 06:06:27,504 INFO __main__: Reports saved: report_2026-12-30.json, report_2026-12-30.html
 2026-12-30 06:06:27,504 INFO __main__: === HouseSearch agent done: 83 new listings ===
+2026-12-31 06:04:31,414 INFO __main__: === HouseSearch agent starting ===
+2026-12-31 06:04:31,530 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for boortmeerbeek
+2026-12-31 06:04:33,555 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for hever
+2026-12-31 06:04:35,580 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for steenokkerzeel
+2026-12-31 06:04:37,607 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for haacht
+2026-12-31 06:04:39,640 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for zemst
+2026-12-31 06:04:41,667 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for kortenberg
+2026-12-31 06:04:43,692 WARNING agent.scrapers.zimmo: [zimmo] HTTP 403 for mechelen
+2026-12-31 06:04:45,693 INFO agent.scraper_base: [zimmo] scraped 0 listings
+2026-12-31 06:04:45,889 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 3190
+2026-12-31 06:04:47,941 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 3191
+2026-12-31 06:04:50,004 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 1820
+2026-12-31 06:04:52,058 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 3150
+2026-12-31 06:04:54,112 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 1980
+2026-12-31 06:04:56,159 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 3070
+2026-12-31 06:04:58,204 WARNING agent.scrapers.logic_immo: [logic-immo] HTTP 403 for 2800
+2026-12-31 06:05:00,206 INFO agent.scraper_base: [logic-immo] scraped 0 listings
+2026-12-31 06:05:15,794 INFO agent.scrapers.local_agencies: [heylen] 2340 total listings
+2026-12-31 06:05:15,796 INFO agent.scraper_base: [heylen] scraped 2340 listings
+2026-12-31 06:05:35,547 INFO agent.scrapers.local_agencies: [dewaele] 728 total listings
+2026-12-31 06:05:35,548 INFO agent.scraper_base: [dewaele] scraped 728 listings
+2026-12-31 06:05:35,549 INFO __main__: 2468 listings pass filters (out of 3068 raw)
+2026-12-31 06:05:35,551 INFO agent.deduplication: 28 new listings out of 2468 total
+2026-12-31 06:05:35,859 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:36,129 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:36,398 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:36,664 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:36,929 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:37,194 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:37,463 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:37,732 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:38,651 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:38,916 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:39,181 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:40,419 ERROR __main__: Telegram send failed: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-31 06:05:40,687 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:40,954 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:41,252 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:41,522 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:41,785 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:42,052 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:42,333 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:42,601 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:42,876 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:43,141 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:43,407 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:43,672 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:43,944 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:44,217 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:44,479 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:44,745 WARNING __main__: Telegram error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:45,016 WARNING __main__: Telegram summary error: {"ok":false,"error_code":404,"description":"Not Found"}
+2026-12-31 06:05:45,022 INFO agent.deduplication: Saved 6270 seen listing IDs
+2026-12-31 06:05:45,029 INFO __main__: Reports saved: report_2026-12-31.json, report_2026-12-31.html
+2026-12-31 06:05:45,029 INFO __main__: === HouseSearch agent done: 28 new listings ===
